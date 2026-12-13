@@ -2,6 +2,10 @@
 
 **CTI-2026-001 | 11 December 2026 | Sanitised public edition**
 
+I investigated a suspicious Amazon recall voicemail by checking its linked domain against DNS and VirusTotal records. The evidence pointed to brand impersonation, but I couldn’t verify who sent the voicemail, whether the related domains shared an operator, or whether anyone was compromised.
+
+[Read the full investigation (PDF)](CTI-2026-001.pdf)
+
 ## Executive assessment
 
 An unsolicited voicemail impersonating Amazon’s safety team directed the recipient to amzqnb[.]com to arrange a refund for an unspecified recalled product. The domain was registered on 1 December 2026 and resolved to 43.172.5.80 on 11 December. VirusTotal historical records associate that address with multiple brand-themed domains, several flagged by security vendors.
